@@ -1,0 +1,11 @@
+config.yaml
+*.db
+__pycache__/
+*.pyc
+.env
+dist/
+build/
+*.egg-info/
+.venv/
+venv/
+.claude/

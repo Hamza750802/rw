@@ -1,0 +1,21 @@
+ai:
+  provider: "openai"
+  api_key: "your_openai_api_key_here"
+  model: "gpt-5.2-mini"
+
+monitoring:
+  keywords:
+    - "project management"
+    - "task tracking"
+    - "productivity tool"
+  subreddits:
+    - "productivity"
+    - "SaaS"
+    - "startups"
+    - "smallbusiness"
+  product_description: |
+    Acme Tasks is a lightweight project management tool for small teams.
+    It features kanban boards, time tracking, and integrations with Slack and GitHub.
+  relevance_threshold: 0.3       # 0.0 to 1.0 — posts below this are hidden
+  poll_interval_minutes: 5       # for monitor mode
+  max_results_per_scan: 25       # max posts per scan cycle
