@@ -1,0 +1,30 @@
+ai:
+  api_key: "PASTE_YOUR_OPENAI_API_KEY"
+  model: "gpt-5.2-mini"
+
+defaults:
+  relevance_threshold: 0.3
+  max_results_per_scan: 100
+  max_pages: 3
+  time_filter: month
+  poll_interval_minutes: 5
+
+products:
+  - name: cheaptts
+    description: "CheapTTS (cheaptts.com) — a text-to-speech API with ElevenLabs-level voice quality but at 10x lower cost."
+    keywords:
+      - "text to speech"
+      - "tts"
+      - "tts api"
+      - "elevenlabs"
+      - "elevenlabs alternative"
+      - "elevenlabs expensive"
+      - "elevenlabs pricing"
+      - "voice synthesis"
+      - "ai voice"
+      - "speech synthesis"
+      - "tts cost"
+      - "cheap tts"
+      - "voice generation"
+      - "ai voiceover"
+    subreddits: []  # empty = search all of Reddit
